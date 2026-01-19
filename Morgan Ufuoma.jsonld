@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "@language": "en-us",
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "CIP119": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0119/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP119:body",
+      "@context": {
+        "references": {
+          "@id": "CIP119:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Identity": "CIP119:IdentityReference",
+            "Link": "CIP119:LinkReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP119:referenceHash",
+              "@context": {
+                "hashDigest": "CIP119:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "paymentAddress": "CIP119:paymentAddress",
+        "givenName": "CIP119:givenName",
+        "image": {
+          "@id": "CIP119:image",
+          "@context": {
+            "ImageObject": "https://schema.org/ImageObject",
+            "contentUrl": "CIP119:contentUrl",
+            "sha256": "CIP119:sha256"
+          }
+        },
+        "objectives": "CIP119:objectives",
+        "motivations": "CIP119:motivations",
+        "qualifications": "CIP119:qualifications",
+        "doNotList": "CIP119:doNotList"
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "hashAlgorithm": "blake2b-256",
+  "body": {
+    "givenName": "Morgan Ufuoma",
+    "image": {
+      "@type": "ImageObject",
+      "contentUrl": "https://raw.githubusercontent.com/blueTheEnigma/cardano-drep-metadata/refs/heads/main/morgan.jpg",
+      "sha256": "558def3434f8bc40aded55044e02b5d8045e0a0696d52a55665c1fc4fec40ba4"
+    },
+    "motivations": "My motivation is rooted in the belief that a decentralized ecosystem is only as strong as its active participants. As a newer member of the Cardano community, I am driven by the philosophy of \"learning by doing.\" I believe that the best way to master the complexities of the Voltaire era is to step into the arena and participate directly in the governance process.\n\nI am motivated to move beyond being a passive holder to becoming an active contributor. I want to demonstrate that you don't need years of history to provide value; you only need curiosity, integrity, and a commitment to the network's future. By documenting my learning journey as a DRep, I aim to demystify the process for others who might feel intimidated by technical barriers. I am here to grow with Cardano.",
+    "objectives": "My primary objective is to act as a bridge for newer ADA holders. I will focus on researching and voting for proposals that make Cardano more accessible, intuitive, and user-friendly. I commit to providing a breakdown for every vote I cast to help others learn alongside me.",
+    "paymentAddress": "addr1qxyewmw2few69y9tml73mt93p7sn8mz770ucp8mlv3d3w0mjnd3q3acd2pkx444c7ak34zkhe9mt3adyjy73k9vufceqx487k9",
+    "qualifications": "Active Learner: Dedicated to studying the Cardano Constitution and Intersect MBO governance documents.\n\nProfessional Background: Recent Mechatronics Engineering graduate with an interest in Energy systems and AI. \n\nCommitment: I have the time and bandwidth to deeply research complex proposals that others may be too busy to read.",
+    "references": [
+      {
+        "@type": "Link",
+        "label": "Professional identity",
+        "uri": "https://www.linkedin.com/in/morgan-ufuoma/"
+      },
+      {
+        "@type": "Link",
+        "label": "Primary channel for communication",
+        "uri": "https://x.com/_sixth_sage"
+      },
+      {
+        "@type": "Link",
+        "label": "Paper Thoughts - Literary Community",
+        "uri": "https://www.instagram.com/ponder_on_paper/"
+      },
+      {
+        "@type": "Link",
+        "label": "Project GENIUS - Tech Community",
+        "uri": "https://x.com/_ProjectGENIUS"
+      },
+      {
+        "@type": "Identity",
+        "label": "Professional identity",
+        "uri": "https://www.linkedin.com/in/morgan-ufuoma/"
+      }
+    ]
+  }
+}
